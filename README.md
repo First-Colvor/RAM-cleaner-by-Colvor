@@ -23,7 +23,7 @@ RAM Cleaner by Colvor распространяется бесплатно под
 
 Все права на EmptyStandbyList.exe принадлежат её соответствующему правообладателю.
 
-Лицензия MIT данного репозитория распространяется исключительно на авторский код проекта RAM Cleaner by Colvor и не распространяется на EmptyStandbyList.exe.
+Лицензия MIT данного репозитория распространяется исключительно на авторский код проекта RAM cleaner by Colvor и не распространяется на EmptyStandbyList.exe.
 
 
 -------------------------------------------------------------------------------------
@@ -44,4 +44,4 @@ An archived copy is used instead of a direct download link because the original 
 
 All rights to EmptyStandbyList.exe belong to its respective copyright holder.
 
-The MIT License of this repository applies exclusively to the original source code of RAM Cleaner by Colvor and does not apply to EmptyStandbyList.exe.
+The MIT License of this repository applies exclusively to the original source code of RAM cleaner by Colvor and does not apply to EmptyStandbyList.exe.
